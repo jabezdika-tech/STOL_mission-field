@@ -1,0 +1,33 @@
+body {
+    background-image: url(background.jpg);
+    background-size: cover;
+}
+
+.main {
+    height: 31px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+a {
+    font-size: 31px;
+    font-family: sans-serif;
+    color: white;
+    text-decoration: none;
+}
+
+.header {
+    font-size: 31px;
+    font-family: sans-serif;
+    color: white;
+}
+
+.btn1 {
+    height: 40px;
+    width: 100px;
+    border: 1px solid white;
+    background: transparent;
+    align-items: center;
+    cursor: pointer;
+}
